@@ -22,7 +22,7 @@ Expected Graduation: 2026 | GPA: 8.3/10
 - **Blockchain**: Ethereum, Solidity, Web3.js, Ethers.js, dApp Development, MetaMask, Smart Contract Deployment
 - **Frontend**: React.js, JavaScript (ES6+), HTML5, CSS3, Responsive UI, State Management, API Integration
 - **Backend**: Node.js, Express.js, REST APIs, JWT Authentication, WebSockets
-- **Electronics & AI**: Python, OpenCV, TensorFlow, Image Processing, Defect Detection Algorithms
+- **Electronics & AI**: Python, OpenCV, TensorFlow, Embedded System Design, Defect Detection Algorithms
 - **Databases**: MongoDB, MySQL
 - **Tools**: Git, GitHub, Postman, VS Code, Figma
 
